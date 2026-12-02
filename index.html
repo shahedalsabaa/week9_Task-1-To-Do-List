@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+  <main class="app">
+    <h2 class="title">My To-Do List</h2>
+    <p class="subtitle">Stay organized and productive</p>
+
+    <form id="todo-form" class="add-row">
+      <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off">
+      <button type="submit" id="add-btn">Add</button>
+    </form>
+
+    <div class="controls">
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+      <button id="clear-btn" class="clear">Clear Completed</button>
+    </div>
+
+    <ul id="todo-list" class="list"></ul>
+
+    <div id="empty" class="empty">
+      <div class="icon">☑</div>
+      <p>No tasks yet. Add one above!</p>
+    </div>
+
+    <p class="counter"><span id="count">0</span> tasks remaining</p>
+  </main>
+
+  <footer>Al-Aqsa University — Web Development 1</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
